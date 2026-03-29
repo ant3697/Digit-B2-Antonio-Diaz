@@ -202,7 +202,7 @@
                 <instance class="exe.engine.field.TextField">
                  <dictionary>
                   <string role="key" value="_id"></string>
-                  <int value="334"></int>
+                  <int value="355"></int>
                   <string role="key" value="_idevice"></string>
                   <none></none>
                   <string role="key" value="_instruc"></string>
@@ -216,7 +216,7 @@
                  </dictionary>
                 </instance>
                 <string role="key" value="_id"></string>
-                <unicode value="23_122_2.14"></unicode>
+                <unicode value="23_122_2.15"></unicode>
                 <string role="key" value="_imageResource"></string>
                 <instance class="exe.engine.resource.Resource" reference="5">
                  <dictionary>
@@ -227,7 +227,7 @@
                   <string role="key" value="_storageName"></string>
                   <string value="aerotermia_360_dise_o_y_simulaci_n.jpg"></string>
                   <string role="key" value="_userName"></string>
-                  <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\aerotermia_360_dise_o_y_simulaci_n.jpg"></string>
+                  <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\aerotermia_360_dise_o_y_simulaci_n.jpg"></string>
                   <string role="key" value="checksum"></string>
                   <string value="c20696b88096658e62be0b425d6b917a"></string>
                   <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -256,7 +256,7 @@
            <string role="key" value="intlinks_to_anchors"></string>
            <dictionary></dictionary>
            <string role="key" value="nextImageId"></string>
-           <int value="15"></int>
+           <int value="16"></int>
            <string role="key" value="parentNode"></string>
            <reference key="4"></reference>
           </dictionary>
@@ -310,7 +310,7 @@
       <instance class="exe.engine.node.Node" reference="8">
        <dictionary>
         <string role="key" value="_title"></string>
-        <unicode value="Tema 1. Presentación del Proyecto (Actividad 2.1)"></unicode>
+        <unicode value="Tema 1. Presentación del Proyecto"></unicode>
         <string role="key" value="idevices"></string>
         <list>
          <instance class="exe.engine.jsidevice.JsIdevice" reference="6">
@@ -386,6 +386,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 504px;&quot;&gt;&lt;img src=&quot;resources/tema_2_presentaci_n_del_proyecto_actividad_2_1_.jpg&quot; alt=&quot;&quot; width=&quot;504&quot; height=&quot;281&quot; /&gt;
 &lt;figcaption class=&quot;figcaption&quot;&gt;&lt;span class=&quot;author&quot;&gt;Términos de Servicio de Google/Gemini para usuarios de pago.&lt;/span&gt; &lt;span class=&quot;license&quot;&gt;&lt;span class=&quot;sep&quot;&gt;(&lt;/span&gt;&lt;span&gt;Dominio público&lt;/span&gt;&lt;span class=&quot;sep&quot;&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/figcaption&gt;
@@ -418,7 +420,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="332"></int>
+                     <int value="367"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -432,7 +434,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="81_127_2.0"></unicode>
+                   <unicode value="81_127_2.1"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="9">
                     <dictionary>
@@ -443,7 +445,7 @@
                      <string role="key" value="_storageName"></string>
                      <string value="tema_2_presentaci_n_del_proyecto_actividad_2_1_.jpg"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_presentaci_n_del_proyecto_actividad_2_1_.jpg"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_presentaci_n_del_proyecto_actividad_2_1_.jpg"></string>
                      <string role="key" value="checksum"></string>
                      <string value="4c5a5981f112cc3bc0dce221099ddebd"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -472,7 +474,7 @@
               <string role="key" value="intlinks_to_anchors"></string>
               <dictionary></dictionary>
               <string role="key" value="nextImageId"></string>
-              <int value="1"></int>
+              <int value="2"></int>
               <string role="key" value="parentNode"></string>
               <reference key="8"></reference>
              </dictionary>
@@ -516,7 +518,7 @@
         <string role="key" value="exportType"></string>
         <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
-        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%201.%20Presentaci%C3%B3n%20del%20Proyecto%20%28Actividad%202.1%29"></string>
+        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%201.%20Presentaci%C3%B3n%20del%20Proyecto"></string>
         <string role="key" value="parent"></string>
         <reference key="4"></reference>
         <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -528,7 +530,7 @@
       <instance class="exe.engine.node.Node" reference="12">
        <dictionary>
         <string role="key" value="_title"></string>
-        <unicode value="Tema 2. Protección de Datos y Derechos Digitales (Actividad 2.3)"></unicode>
+        <unicode value="Tema 2. Protección de Datos y Derechos Digitales"></unicode>
         <string role="key" value="idevices"></string>
         <list>
          <instance class="exe.engine.jsidevice.JsIdevice" reference="10">
@@ -604,6 +606,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 600px;&quot;&gt;&lt;img src=&quot;resources/tema_2_1_enunciado.png&quot; alt=&quot;&quot; width=&quot;600&quot; height=&quot;203&quot; /&gt;
 &lt;figcaption class=&quot;figcaption&quot;&gt;&lt;span class=&quot;author&quot;&gt;Términos de Servicio de Google/Gemini para usuarios de pago.&lt;/span&gt; &lt;span class=&quot;license&quot;&gt;&lt;span class=&quot;sep&quot;&gt;(&lt;/span&gt;&lt;span&gt;Dominio público&lt;/span&gt;&lt;span class=&quot;sep&quot;&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/figcaption&gt;
@@ -628,7 +632,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="349"></int>
+                     <int value="360"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -642,7 +646,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="82_128_2.2"></unicode>
+                   <unicode value="82_128_2.3"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="13">
                     <dictionary>
@@ -653,7 +657,7 @@
                      <string role="key" value="_storageName"></string>
                      <string value="tema_2_1_enunciado.png"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_1_enunciado.png"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_1_enunciado.png"></string>
                      <string role="key" value="checksum"></string>
                      <string value="417285abb2f5f287a78ca7cc85d43822"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -682,7 +686,7 @@
               <string role="key" value="intlinks_to_anchors"></string>
               <dictionary></dictionary>
               <string role="key" value="nextImageId"></string>
-              <int value="3"></int>
+              <int value="4"></int>
               <string role="key" value="parentNode"></string>
               <reference key="12"></reference>
              </dictionary>
@@ -726,7 +730,7 @@
         <string role="key" value="exportType"></string>
         <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
-        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales%20%28Actividad%202.3%29"></string>
+        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales"></string>
         <string role="key" value="parent"></string>
         <reference key="4"></reference>
         <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -812,6 +816,8 @@
                  <string value=""></string>
                  <string role="key" value="anchor_names"></string>
                  <list></list>
+                 <string role="key" value="anchors_linked_from_fields"></string>
+                 <dictionary></dictionary>
                  <string role="key" value="content_w_resourcePaths"></string>
                  <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 517px;&quot;&gt;&lt;img src=&quot;resources/tema_2_1_protecci_n_de_datos_personales.jpg&quot; alt=&quot;&quot; width=&quot;517&quot; height=&quot;344&quot; /&gt;
 &lt;figcaption class=&quot;figcaption&quot;&gt;&lt;span class=&quot;author&quot;&gt;Términos de Servicio de Google/Gemini para usuarios de pago.&lt;/span&gt; &lt;span class=&quot;license&quot;&gt;&lt;span class=&quot;sep&quot;&gt;(&lt;/span&gt;&lt;span&gt;Dominio público&lt;/span&gt;&lt;span class=&quot;sep&quot;&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/figcaption&gt;
@@ -846,7 +852,7 @@
                       <instance class="exe.engine.field.TextField">
                        <dictionary>
                         <string role="key" value="_id"></string>
-                        <int value="335"></int>
+                        <int value="363"></int>
                         <string role="key" value="_idevice"></string>
                         <none></none>
                         <string role="key" value="_instruc"></string>
@@ -860,7 +866,7 @@
                        </dictionary>
                       </instance>
                       <string role="key" value="_id"></string>
-                      <unicode value="83_129_2.0"></unicode>
+                      <unicode value="83_129_2.2"></unicode>
                       <string role="key" value="_imageResource"></string>
                       <instance class="exe.engine.resource.Resource" reference="17">
                        <dictionary>
@@ -871,7 +877,7 @@
                         <string role="key" value="_storageName"></string>
                         <string value="tema_2_1_protecci_n_de_datos_personales.jpg"></string>
                         <string role="key" value="_userName"></string>
-                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_1_protecci_n_de_datos_personales.jpg"></string>
+                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_1_protecci_n_de_datos_personales.jpg"></string>
                         <string role="key" value="checksum"></string>
                         <string value="d3e9c0a6b19a539ddd90b461a32d5dce"></string>
                         <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -898,7 +904,7 @@
                       <instance class="exe.engine.field.TextField">
                        <dictionary>
                         <string role="key" value="_id"></string>
-                        <int value="345"></int>
+                        <int value="364"></int>
                         <string role="key" value="_idevice"></string>
                         <none></none>
                         <string role="key" value="_instruc"></string>
@@ -912,7 +918,7 @@
                        </dictionary>
                       </instance>
                       <string role="key" value="_id"></string>
-                      <unicode value="83_129_2.1"></unicode>
+                      <unicode value="83_129_2.3"></unicode>
                       <string role="key" value="_imageResource"></string>
                       <instance class="exe.engine.resource.Resource" reference="18">
                        <dictionary>
@@ -923,7 +929,7 @@
                         <string role="key" value="_storageName"></string>
                         <string value="tema_2_1_protecci_n_de_datos_personales.png"></string>
                         <string role="key" value="_userName"></string>
-                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_1_protecci_n_de_datos_personales.png"></string>
+                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_1_protecci_n_de_datos_personales.png"></string>
                         <string role="key" value="checksum"></string>
                         <string value="3d69fa863b5c288591868d7687622296"></string>
                         <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -952,7 +958,7 @@
                  <string role="key" value="intlinks_to_anchors"></string>
                  <dictionary></dictionary>
                  <string role="key" value="nextImageId"></string>
-                 <int value="2"></int>
+                 <int value="4"></int>
                  <string role="key" value="parentNode"></string>
                  <reference key="16"></reference>
                 </dictionary>
@@ -997,7 +1003,7 @@
            <string role="key" value="exportType"></string>
            <string value="website"></string>
            <string role="key" value="last_full_node_path"></string>
-           <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales%20%28Actividad%202.3%29:2.1.%20Protecci%C3%B3n%20de%20Datos%20Personales%3A"></string>
+           <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales:2.1.%20Protecci%C3%B3n%20de%20Datos%20Personales%3A"></string>
            <string role="key" value="parent"></string>
            <reference key="12"></reference>
            <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -1085,6 +1091,8 @@
                  <string value=""></string>
                  <string role="key" value="anchor_names"></string>
                  <list></list>
+                 <string role="key" value="anchors_linked_from_fields"></string>
+                 <dictionary></dictionary>
                  <string role="key" value="content_w_resourcePaths"></string>
                  <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p&gt;En nuestro trabajo diario como instaladores y proyectistas térmicos, la seguridad de la información ha dejado de ser un aspecto secundario para convertirse en una prioridad absoluta. Con la llegada del Internet de las Cosas (IoT), la domótica y los sistemas de climatización inteligentes, aplicar buenas prácticas de ciberseguridad desde el aula es el primer paso ineludible para garantizar la integridad de nuestros proyectos y la estricta confidencialidad de los futuros clientes. Un fallo de seguridad en nuestras bases de datos podría comprometer los esquemas y planos de todo un bloque de viviendas. A continuación, se detallan las medidas técnicas y organizativas clave que debes aplicar rigurosamente en tu trabajo:&lt;/p&gt;
 &lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 600px;&quot;&gt;&lt;img src=&quot;resources/tema_2_2_tus_derechos_digitales_lopdgdd_.jpg&quot; alt=&quot;&quot; width=&quot;600&quot; height=&quot;327&quot; /&gt;
@@ -1119,7 +1127,7 @@
                       <instance class="exe.engine.field.TextField">
                        <dictionary>
                         <string role="key" value="_id"></string>
-                        <int value="346"></int>
+                        <int value="361"></int>
                         <string role="key" value="_idevice"></string>
                         <none></none>
                         <string role="key" value="_instruc"></string>
@@ -1133,7 +1141,7 @@
                        </dictionary>
                       </instance>
                       <string role="key" value="_id"></string>
-                      <unicode value="94_140_2.0"></unicode>
+                      <unicode value="94_140_2.2"></unicode>
                       <string role="key" value="_imageResource"></string>
                       <instance class="exe.engine.resource.Resource" reference="22">
                        <dictionary>
@@ -1142,11 +1150,11 @@
                         <string role="key" value="_package"></string>
                         <reference key="2"></reference>
                         <string role="key" value="_storageName"></string>
-                        <string value="tema_2_2_tus_derechos_digitales_lopdgdd_.jpg"></string>
+                        <string value="tema_2_1_garantia_y_derechos_digitales.png"></string>
                         <string role="key" value="_userName"></string>
-                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_2_tus_derechos_digitales_lopdgdd_.jpg"></string>
+                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_1_garantia_y_derechos_digitales.png"></string>
                         <string role="key" value="checksum"></string>
-                        <string value="d40624e9d94faeebd2b7f00db0e4aa68"></string>
+                        <string value="9a5cba73dad87bead50aa7ce19fe48bb"></string>
                         <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                         <int value="2"></int>
                         <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -1171,7 +1179,7 @@
                       <instance class="exe.engine.field.TextField">
                        <dictionary>
                         <string role="key" value="_id"></string>
-                        <int value="347"></int>
+                        <int value="365"></int>
                         <string role="key" value="_idevice"></string>
                         <none></none>
                         <string role="key" value="_instruc"></string>
@@ -1185,7 +1193,7 @@
                        </dictionary>
                       </instance>
                       <string role="key" value="_id"></string>
-                      <unicode value="94_140_2.1"></unicode>
+                      <unicode value="94_140_2.3"></unicode>
                       <string role="key" value="_imageResource"></string>
                       <instance class="exe.engine.resource.Resource" reference="23">
                        <dictionary>
@@ -1194,11 +1202,11 @@
                         <string role="key" value="_package"></string>
                         <reference key="2"></reference>
                         <string role="key" value="_storageName"></string>
-                        <string value="tema_2_1_garantia_y_derechos_digitales.png"></string>
+                        <string value="tema_2_2_tus_derechos_digitales_lopdgdd_.jpg"></string>
                         <string role="key" value="_userName"></string>
-                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_1_garantia_y_derechos_digitales.png"></string>
+                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_2_tus_derechos_digitales_lopdgdd_.jpg"></string>
                         <string role="key" value="checksum"></string>
-                        <string value="9a5cba73dad87bead50aa7ce19fe48bb"></string>
+                        <string value="d40624e9d94faeebd2b7f00db0e4aa68"></string>
                         <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                         <int value="2"></int>
                         <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -1225,7 +1233,7 @@
                  <string role="key" value="intlinks_to_anchors"></string>
                  <dictionary></dictionary>
                  <string role="key" value="nextImageId"></string>
-                 <int value="2"></int>
+                 <int value="4"></int>
                  <string role="key" value="parentNode"></string>
                  <reference key="21"></reference>
                 </dictionary>
@@ -1270,7 +1278,7 @@
            <string role="key" value="exportType"></string>
            <string value="website"></string>
            <string role="key" value="last_full_node_path"></string>
-           <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales%20%28Actividad%202.3%29:2.2.%20Tus%20Derechos%20Digitales%20%28LOPDGDD%29%3A"></string>
+           <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales:2.2.%20Tus%20Derechos%20Digitales%20%28LOPDGDD%29%3A"></string>
            <string role="key" value="parent"></string>
            <reference key="12"></reference>
            <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -1358,6 +1366,8 @@
                  <string value=""></string>
                  <string role="key" value="anchor_names"></string>
                  <list></list>
+                 <string role="key" value="anchors_linked_from_fields"></string>
+                 <dictionary></dictionary>
                  <string role="key" value="content_w_resourcePaths"></string>
                  <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 488px;&quot;&gt;&lt;img src=&quot;resources/tema_2_3_licencias_creative_commons_.jpg&quot; alt=&quot;&quot; width=&quot;488&quot; height=&quot;266&quot; /&gt;
 &lt;figcaption class=&quot;figcaption&quot;&gt;&lt;span class=&quot;author&quot;&gt;Términos de Servicio de Google/Gemini para usuarios de pago.&lt;/span&gt; &lt;span class=&quot;license&quot;&gt;&lt;span class=&quot;sep&quot;&gt;(&lt;/span&gt;&lt;span&gt;Dominio público&lt;/span&gt;&lt;span class=&quot;sep&quot;&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/figcaption&gt;
@@ -1392,7 +1402,7 @@
                       <instance class="exe.engine.field.TextField">
                        <dictionary>
                         <string role="key" value="_id"></string>
-                        <int value="337"></int>
+                        <int value="362"></int>
                         <string role="key" value="_idevice"></string>
                         <none></none>
                         <string role="key" value="_instruc"></string>
@@ -1406,7 +1416,7 @@
                        </dictionary>
                       </instance>
                       <string role="key" value="_id"></string>
-                      <unicode value="85_131_2.0"></unicode>
+                      <unicode value="85_131_2.2"></unicode>
                       <string role="key" value="_imageResource"></string>
                       <instance class="exe.engine.resource.Resource" reference="27">
                        <dictionary>
@@ -1415,11 +1425,11 @@
                         <string role="key" value="_package"></string>
                         <reference key="2"></reference>
                         <string role="key" value="_storageName"></string>
-                        <string value="tema_2_3_licencias_creative_commons_.jpg"></string>
+                        <string value="tema_2_1_licencias_y_uso_responsable_de_contenidos.png"></string>
                         <string role="key" value="_userName"></string>
-                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_3_licencias_creative_commons_.jpg"></string>
+                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_1_licencias_y_uso_responsable_de_contenidos.png"></string>
                         <string role="key" value="checksum"></string>
-                        <string value="59039e1bc3a50b293f48811f28f55bff"></string>
+                        <string value="0886226018e444626a1246c55be7b815"></string>
                         <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                         <int value="2"></int>
                         <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -1444,7 +1454,7 @@
                       <instance class="exe.engine.field.TextField">
                        <dictionary>
                         <string role="key" value="_id"></string>
-                        <int value="348"></int>
+                        <int value="366"></int>
                         <string role="key" value="_idevice"></string>
                         <none></none>
                         <string role="key" value="_instruc"></string>
@@ -1458,7 +1468,7 @@
                        </dictionary>
                       </instance>
                       <string role="key" value="_id"></string>
-                      <unicode value="85_131_2.1"></unicode>
+                      <unicode value="85_131_2.3"></unicode>
                       <string role="key" value="_imageResource"></string>
                       <instance class="exe.engine.resource.Resource" reference="28">
                        <dictionary>
@@ -1467,11 +1477,11 @@
                         <string role="key" value="_package"></string>
                         <reference key="2"></reference>
                         <string role="key" value="_storageName"></string>
-                        <string value="tema_2_1_licencias_y_uso_responsable_de_contenidos.png"></string>
+                        <string value="tema_2_3_licencias_creative_commons_.jpg"></string>
                         <string role="key" value="_userName"></string>
-                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_2_1_licencias_y_uso_responsable_de_contenidos.png"></string>
+                        <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_2_3_licencias_creative_commons_.jpg"></string>
                         <string role="key" value="checksum"></string>
-                        <string value="0886226018e444626a1246c55be7b815"></string>
+                        <string value="59039e1bc3a50b293f48811f28f55bff"></string>
                         <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                         <int value="2"></int>
                         <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -1498,7 +1508,7 @@
                  <string role="key" value="intlinks_to_anchors"></string>
                  <dictionary></dictionary>
                  <string role="key" value="nextImageId"></string>
-                 <int value="2"></int>
+                 <int value="4"></int>
                  <string role="key" value="parentNode"></string>
                  <reference key="26"></reference>
                 </dictionary>
@@ -1543,7 +1553,7 @@
            <string role="key" value="exportType"></string>
            <string value="website"></string>
            <string role="key" value="last_full_node_path"></string>
-           <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales%20%28Actividad%202.3%29:2.3.%20Licencias%20%28Creative%20Commons%29"></string>
+           <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%202.%20Protecci%C3%B3n%20de%20Datos%20y%20Derechos%20Digitales:2.3.%20Licencias%20%28Creative%20Commons%29"></string>
            <string role="key" value="parent"></string>
            <reference key="12"></reference>
            <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -1558,7 +1568,7 @@
       <instance class="exe.engine.node.Node" reference="31">
        <dictionary>
         <string role="key" value="_title"></string>
-        <unicode value="Tema 3. Nuestro Reto: El Portfolio Digital (Actividad 4.1)"></unicode>
+        <unicode value="Tema 3. Nuestro Reto: El Portfolio Digital"></unicode>
         <string role="key" value="idevices"></string>
         <list>
          <instance class="exe.engine.jsidevice.JsIdevice" reference="29">
@@ -1634,6 +1644,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 505px;&quot;&gt;&lt;img src=&quot;resources/tema_3_nuestro_reto_el_portfolio_digital_actividad_4_1_.jpg&quot; alt=&quot;&quot; width=&quot;505&quot; height=&quot;275&quot; /&gt;
 &lt;figcaption class=&quot;figcaption&quot;&gt;&lt;span class=&quot;author&quot;&gt;Términos de Servicio de Google/Gemini para usuarios de pago.&lt;/span&gt; &lt;span class=&quot;license&quot;&gt;&lt;span class=&quot;sep&quot;&gt;(&lt;/span&gt;&lt;span&gt;Dominio público&lt;/span&gt;&lt;span class=&quot;sep&quot;&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/figcaption&gt;
@@ -1663,7 +1675,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="338"></int>
+                     <int value="368"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -1677,7 +1689,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="86_132_2.0"></unicode>
+                   <unicode value="86_132_2.1"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="32">
                     <dictionary>
@@ -1688,7 +1700,7 @@
                      <string role="key" value="_storageName"></string>
                      <string value="tema_3_nuestro_reto_el_portfolio_digital_actividad_4_1_.jpg"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_3_nuestro_reto_el_portfolio_digital_actividad_4_1_.jpg"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_3_nuestro_reto_el_portfolio_digital_actividad_4_1_.jpg"></string>
                      <string role="key" value="checksum"></string>
                      <string value="919e0ed4b7e8c0af9c147585dc794c29"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
@@ -1717,7 +1729,7 @@
               <string role="key" value="intlinks_to_anchors"></string>
               <dictionary></dictionary>
               <string role="key" value="nextImageId"></string>
-              <int value="1"></int>
+              <int value="2"></int>
               <string role="key" value="parentNode"></string>
               <reference key="31"></reference>
              </dictionary>
@@ -1761,7 +1773,7 @@
         <string role="key" value="exportType"></string>
         <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
-        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%203.%20Nuestro%20Reto%3A%20El%20Portfolio%20Digital%20%28Actividad%204.1%29"></string>
+        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%203.%20Nuestro%20Reto%3A%20El%20Portfolio%20Digital"></string>
         <string role="key" value="parent"></string>
         <reference key="4"></reference>
         <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -1773,7 +1785,7 @@
       <instance class="exe.engine.node.Node" reference="35">
        <dictionary>
         <string role="key" value="_title"></string>
-        <unicode value="Tema 4. Recursos y Herramientas (Actividad 5.1)"></unicode>
+        <unicode value="Tema 4. Recursos y Herramientas"></unicode>
         <string role="key" value="idevices"></string>
         <list>
          <instance class="exe.engine.jsidevice.JsIdevice" reference="33">
@@ -1849,6 +1861,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 527px;&quot;&gt;&lt;img src=&quot;resources/tema_4_recursos_y_herramientas_actividad_5_1_.jpg&quot; alt=&quot;&quot; width=&quot;527&quot; height=&quot;287&quot; /&gt;
 &lt;figcaption class=&quot;figcaption&quot;&gt;&lt;span class=&quot;author&quot;&gt;Términos de Servicio de Google/Gemini para usuarios de pago.&lt;/span&gt; &lt;span class=&quot;license&quot;&gt;&lt;span class=&quot;sep&quot;&gt;(&lt;/span&gt;&lt;span&gt;Dominio público&lt;/span&gt;&lt;span class=&quot;sep&quot;&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/figcaption&gt;
@@ -1885,7 +1899,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="339"></int>
+                     <int value="358"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -1899,7 +1913,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="87_133_2.0"></unicode>
+                   <unicode value="87_133_2.3"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="36">
                     <dictionary>
@@ -1908,11 +1922,11 @@
                      <string role="key" value="_package"></string>
                      <reference key="2"></reference>
                      <string role="key" value="_storageName"></string>
-                     <string value="tema_4_recursos_y_herramientas_actividad_5_1_.jpg"></string>
+                     <string value="mapa_mental_bz.jpg"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\tema_4_recursos_y_herramientas_actividad_5_1_.jpg"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\mapa_mental_bz.jpg"></string>
                      <string role="key" value="checksum"></string>
-                     <string value="c5df0372f847968ae16073059125fca2"></string>
+                     <string value="463766b40ba6e6a7604e08bbdfaad67c"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                      <int value="2"></int>
                      <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -1937,7 +1951,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="353"></int>
+                     <int value="369"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -1951,7 +1965,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="87_133_2.2"></unicode>
+                   <unicode value="87_133_2.4"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="37">
                     <dictionary>
@@ -1960,11 +1974,11 @@
                      <string role="key" value="_package"></string>
                      <reference key="2"></reference>
                      <string role="key" value="_storageName"></string>
-                     <string value="mapa_mental_bz.jpg"></string>
+                     <string value="tema_4_recursos_y_herramientas_actividad_5_1_.jpg"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\mapa_mental_bz.jpg"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\tema_4_recursos_y_herramientas_actividad_5_1_.jpg"></string>
                      <string role="key" value="checksum"></string>
-                     <string value="463766b40ba6e6a7604e08bbdfaad67c"></string>
+                     <string value="c5df0372f847968ae16073059125fca2"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                      <int value="2"></int>
                      <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -1991,7 +2005,7 @@
               <string role="key" value="intlinks_to_anchors"></string>
               <dictionary></dictionary>
               <string role="key" value="nextImageId"></string>
-              <int value="3"></int>
+              <int value="5"></int>
               <string role="key" value="parentNode"></string>
               <reference key="35"></reference>
              </dictionary>
@@ -2036,7 +2050,7 @@
         <string role="key" value="exportType"></string>
         <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
-        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%204.%20Recursos%20y%20Herramientas%20%28Actividad%205.1%29"></string>
+        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%204.%20Recursos%20y%20Herramientas"></string>
         <string role="key" value="parent"></string>
         <reference key="4"></reference>
         <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -2048,7 +2062,7 @@
       <instance class="exe.engine.node.Node" reference="40">
        <dictionary>
         <string role="key" value="_title"></string>
-        <unicode value="Tema 5. Fases y Línea Temporal (Actividad 7.1)"></unicode>
+        <unicode value="Tema 5. Fases y Línea Temporal"></unicode>
         <string role="key" value="idevices"></string>
         <list>
          <instance class="exe.engine.jsidevice.JsIdevice" reference="38">
@@ -2124,6 +2138,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;figure class=&quot;exe-figure exe-image float-right license-pd&quot; style=&quot;width: 880px;&quot;&gt;&lt;img src=&quot;resources/cronograma.png&quot; alt=&quot;&quot; width=&quot;880&quot; height=&quot;626&quot; /&gt;
 &lt;figcaption class=&quot;figcaption&quot;&gt;&lt;span class=&quot;license&quot;&gt;&lt;span class=&quot;tit&quot;&gt;Licencia: &lt;/span&gt;&lt;span&gt;Dominio público&lt;/span&gt;&lt;/span&gt;&lt;/figcaption&gt;
@@ -2161,7 +2177,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="340"></int>
+                     <int value="354"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -2175,7 +2191,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="88_134_2.0"></unicode>
+                   <unicode value="88_134_2.3"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="41">
                     <dictionary>
@@ -2184,11 +2200,11 @@
                      <string role="key" value="_package"></string>
                      <reference key="2"></reference>
                      <string role="key" value="_storageName"></string>
-                     <string value="cronograma.png"></string>
+                     <string value="07_1_actividad_resoluci_n_mapa_mental.png"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\cronograma.png"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\07_1_actividad_resoluci_n_mapa_mental.png"></string>
                      <string role="key" value="checksum"></string>
-                     <string value="9de2dfbc54e09b684f516fa63d9c1f82"></string>
+                     <string value="b31e4a72ee8fe01671b9192b69321a20"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                      <int value="2"></int>
                      <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -2213,7 +2229,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="352"></int>
+                     <int value="356"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -2227,7 +2243,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="88_134_2.2"></unicode>
+                   <unicode value="88_134_2.4"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="42">
                     <dictionary>
@@ -2236,11 +2252,11 @@
                      <string role="key" value="_package"></string>
                      <reference key="2"></reference>
                      <string role="key" value="_storageName"></string>
-                     <string value="07_1_actividad_resoluci_n_mapa_mental.png"></string>
+                     <string value="cronograma.png"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\07_1_actividad_resoluci_n_mapa_mental.png"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\cronograma.png"></string>
                      <string role="key" value="checksum"></string>
-                     <string value="b31e4a72ee8fe01671b9192b69321a20"></string>
+                     <string value="9de2dfbc54e09b684f516fa63d9c1f82"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                      <int value="2"></int>
                      <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -2267,7 +2283,7 @@
               <string role="key" value="intlinks_to_anchors"></string>
               <dictionary></dictionary>
               <string role="key" value="nextImageId"></string>
-              <int value="3"></int>
+              <int value="5"></int>
               <string role="key" value="parentNode"></string>
               <reference key="40"></reference>
              </dictionary>
@@ -2312,7 +2328,7 @@
         <string role="key" value="exportType"></string>
         <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
-        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%205.%20Fases%20y%20L%C3%ADnea%20Temporal%20%28Actividad%207.1%29"></string>
+        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%205.%20Fases%20y%20L%C3%ADnea%20Temporal"></string>
         <string role="key" value="parent"></string>
         <reference key="4"></reference>
         <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -2324,7 +2340,7 @@
       <instance class="exe.engine.node.Node" reference="45">
        <dictionary>
         <string role="key" value="_title"></string>
-        <unicode value="Tema 6. Instrumentos de Evaluación (Actividad 8.1)"></unicode>
+        <unicode value="Tema 6. Instrumentos de Evaluación"></unicode>
         <string role="key" value="idevices"></string>
         <list>
          <instance class="exe.engine.jsidevice.JsIdevice" reference="43">
@@ -2400,6 +2416,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p&gt;Para asegurar que el proceso de aprendizaje sea verdaderamente transparente, objetivo y constructivo para todas las partes implicadas, en este apartado presentamos y detallamos las herramientas metodológicas que emplearemos para medir nuestro progreso conjunto. En el marco de la Situación de Aprendizaje &quot;Aerotermia 360º&quot;, la evaluación no se concibe en absoluto como un mero trámite calificador de final de trimestre destinado a sancionar errores. Al contrario, se articula como un mecanismo continuo, rico en feedback y diseñado específicamente para acompañaros en cada paso crítico del proyecto técnico. El propósito fundamental de estos instrumentos es empoderar al alumnado, permitiéndole identificar de forma autónoma sus fortalezas y sus áreas de mejora, tanto a nivel estrictamente técnico (cálculos, manejo de normativa) como en el desarrollo de las mal llamadas &quot;habilidades blandas&quot;, tan demandadas hoy en día en las empresas del sector térmico: el trabajo en equipo, el liderazgo rotatorio y la comunicación eficaz frente a un cliente o dirección facultativa.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;¿Cómo seremos evaluados entonces?&lt;/strong&gt; Bajo tres premisas innegociables: la evaluación será continua (no dependerá de un examen único final), formativa (orientada siempre a la mejora durante el proceso) y justa (basada en criterios públicos y conocidos por todos desde el día uno).&lt;/p&gt;
@@ -2450,7 +2468,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="342"></int>
+                     <int value="357"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -2464,7 +2482,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="89_135_2.1"></unicode>
+                   <unicode value="89_135_2.3"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="46">
                     <dictionary>
@@ -2473,11 +2491,11 @@
                      <string role="key" value="_package"></string>
                      <reference key="2"></reference>
                      <string role="key" value="_storageName"></string>
-                     <string value="rubrica.png"></string>
+                     <string value="diana.png"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\rubrica.png"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\diana.png"></string>
                      <string role="key" value="checksum"></string>
-                     <string value="d58600bdedf6012162368998b315343e"></string>
+                     <string value="1f9f9325e726f791fc95b123dedb09fd"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                      <int value="2"></int>
                      <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -2502,7 +2520,7 @@
                    <instance class="exe.engine.field.TextField">
                     <dictionary>
                      <string role="key" value="_id"></string>
-                     <int value="343"></int>
+                     <int value="359"></int>
                      <string role="key" value="_idevice"></string>
                      <none></none>
                      <string role="key" value="_instruc"></string>
@@ -2516,7 +2534,7 @@
                     </dictionary>
                    </instance>
                    <string role="key" value="_id"></string>
-                   <unicode value="89_135_2.2"></unicode>
+                   <unicode value="89_135_2.4"></unicode>
                    <string role="key" value="_imageResource"></string>
                    <instance class="exe.engine.resource.Resource" reference="47">
                     <dictionary>
@@ -2525,11 +2543,11 @@
                      <string role="key" value="_package"></string>
                      <reference key="2"></reference>
                      <string role="key" value="_storageName"></string>
-                     <string value="diana.png"></string>
+                     <string value="rubrica.png"></string>
                      <string role="key" value="_userName"></string>
-                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpcst64z.eXe\\previews\\diana.png"></string>
+                     <string value="c:\\users\\laptop\\appdata\\local\\temp\\tmpy_v6gw\\rubrica.png"></string>
                      <string role="key" value="checksum"></string>
-                     <string value="1f9f9325e726f791fc95b123dedb09fd"></string>
+                     <string value="d58600bdedf6012162368998b315343e"></string>
                      <string role="key" value="exe.engine.resource.Resource.persistenceVersion"></string>
                      <int value="2"></int>
                      <string role="key" value="exe.engine.resource._Resource.persistenceVersion"></string>
@@ -2556,7 +2574,7 @@
               <string role="key" value="intlinks_to_anchors"></string>
               <dictionary></dictionary>
               <string role="key" value="nextImageId"></string>
-              <int value="3"></int>
+              <int value="5"></int>
               <string role="key" value="parentNode"></string>
               <reference key="45"></reference>
              </dictionary>
@@ -2601,7 +2619,7 @@
         <string role="key" value="exportType"></string>
         <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
-        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%206.%20Instrumentos%20de%20Evaluaci%C3%B3n%20%28Actividad%208.1%29"></string>
+        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Tema%206.%20Instrumentos%20de%20Evaluaci%C3%B3n"></string>
         <string role="key" value="parent"></string>
         <reference key="4"></reference>
         <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -2613,7 +2631,7 @@
       <instance class="exe.engine.node.Node" reference="50">
        <dictionary>
         <string role="key" value="_title"></string>
-        <unicode value="Guía Didáctica (Obligatorio - Actividad 6.1)"></unicode>
+        <unicode value="Guía Didáctica"></unicode>
         <string role="key" value="idevices"></string>
         <list>
          <instance class="exe.engine.jsidevice.JsIdevice" reference="48">
@@ -2689,6 +2707,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p&gt;Este apartado está concebido como un Recurso Educativo Abierto (REA) dirigido a otros docentes de Formación Profesional que deseen replicar, adaptar o inspirarse en esta Situación de Aprendizaje (SdA) para sus propias aulas. Creemos firmemente que la transparencia pedagógica y el intercambio de buenas prácticas son fundamentales para enriquecer la calidad de la enseñanza técnica y facilitar la labor del profesorado.&lt;/p&gt;
 &lt;p&gt;La siguiente tabla de concreción curricular no solo secuencia las actividades cronológicamente, sino que establece un puente directo y justificado entre el trabajo diario en el aula-taller y los Resultados de Aprendizaje (RA) exigidos por el currículo oficial del módulo de Configuración de Instalaciones Caloríficas. Cada tarea ha sido meticulosamente diseñada para movilizar saberes técnicos específicos a través de un andamiaje digital progresivo, garantizando que el uso de la tecnología tenga siempre un propósito pedagógico claro:&lt;/p&gt;
@@ -2715,7 +2735,7 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="50"></reference>
              </dictionary>
             </instance>
            </list>
@@ -2816,6 +2836,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;table border=&quot;1&quot; style=&quot;height: 105px; width: 77.7849%; margin-left: auto; margin-right: auto;&quot; height=&quot;105&quot;&gt;
 &lt;tbody&gt;
@@ -2874,7 +2896,7 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="50"></reference>
              </dictionary>
             </instance>
            </list>
@@ -2975,6 +2997,8 @@
               <string value=""></string>
               <string role="key" value="anchor_names"></string>
               <list></list>
+              <string role="key" value="anchors_linked_from_fields"></string>
+              <dictionary></dictionary>
               <string role="key" value="content_w_resourcePaths"></string>
               <unicode content="true" value="&lt;div class=&quot;exe-text&quot;&gt;&lt;p&gt;Para facilitar su implementación en otros contextos educativos, a continuación se detalla la justificación didáctica de cada bloque metodológico:&lt;/p&gt;
 &lt;ul&gt;
@@ -3007,7 +3031,7 @@
               <string role="key" value="nextImageId"></string>
               <int value="0"></int>
               <string role="key" value="parentNode"></string>
-              <none></none>
+              <reference key="50"></reference>
              </dictionary>
             </instance>
            </list>
@@ -3047,7 +3071,7 @@
         <string role="key" value="exportType"></string>
         <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
-        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Gu%C3%ADa%20Did%C3%A1ctica%20%28Obligatorio%20-%20Actividad%206.1%29"></string>
+        <string value="exe-node:Aerotermia%20360%C2%BA%3A%20Dise%C3%B1o%20y%20Simulaci%C3%B3n:Gu%C3%ADa%20Did%C3%A1ctica"></string>
         <string role="key" value="parent"></string>
         <reference key="4"></reference>
         <string role="key" value="top_anchors_linked_from_fields"></string>
@@ -3269,7 +3293,7 @@
   <string role="key" value="backgroundImgTile"></string>
   <bool value="0"></bool>
   <string role="key" value="currentNode"></string>
-  <reference key="57"></reference>
+  <reference key="50"></reference>
   <string role="key" value="dublinCore"></string>
   <instance class="exe.engine.package.DublinCore">
    <dictionary>
@@ -4405,11 +4429,11 @@
   <dictionary>
    <string role="key" value="0886226018e444626a1246c55be7b815"></string>
    <list>
-    <reference key="28"></reference>
+    <reference key="27"></reference>
    </list>
    <string role="key" value="1f9f9325e726f791fc95b123dedb09fd"></string>
    <list>
-    <reference key="47"></reference>
+    <reference key="46"></reference>
    </list>
    <string role="key" value="3d69fa863b5c288591868d7687622296"></string>
    <list>
@@ -4421,7 +4445,7 @@
    </list>
    <string role="key" value="463766b40ba6e6a7604e08bbdfaad67c"></string>
    <list>
-    <reference key="37"></reference>
+    <reference key="36"></reference>
    </list>
    <string role="key" value="4c5a5981f112cc3bc0dce221099ddebd"></string>
    <list>
@@ -4429,7 +4453,7 @@
    </list>
    <string role="key" value="59039e1bc3a50b293f48811f28f55bff"></string>
    <list>
-    <reference key="27"></reference>
+    <reference key="28"></reference>
    </list>
    <string role="key" value="919e0ed4b7e8c0af9c147585dc794c29"></string>
    <list>
@@ -4437,15 +4461,15 @@
    </list>
    <string role="key" value="9a5cba73dad87bead50aa7ce19fe48bb"></string>
    <list>
-    <reference key="23"></reference>
+    <reference key="22"></reference>
    </list>
    <string role="key" value="9de2dfbc54e09b684f516fa63d9c1f82"></string>
    <list>
-    <reference key="41"></reference>
+    <reference key="42"></reference>
    </list>
    <string role="key" value="b31e4a72ee8fe01671b9192b69321a20"></string>
    <list>
-    <reference key="42"></reference>
+    <reference key="41"></reference>
    </list>
    <string role="key" value="c20696b88096658e62be0b425d6b917a"></string>
    <list>
@@ -4453,7 +4477,7 @@
    </list>
    <string role="key" value="c5df0372f847968ae16073059125fca2"></string>
    <list>
-    <reference key="36"></reference>
+    <reference key="37"></reference>
    </list>
    <string role="key" value="d3e9c0a6b19a539ddd90b461a32d5dce"></string>
    <list>
@@ -4461,11 +4485,11 @@
    </list>
    <string role="key" value="d40624e9d94faeebd2b7f00db0e4aa68"></string>
    <list>
-    <reference key="22"></reference>
+    <reference key="23"></reference>
    </list>
    <string role="key" value="d58600bdedf6012162368998b315343e"></string>
    <list>
-    <reference key="46"></reference>
+    <reference key="47"></reference>
    </list>
   </dictionary>
   <string role="key" value="root"></string>
